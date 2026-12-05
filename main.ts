@@ -1,4 +1,6 @@
 // Seven-Day Desk-Break Plan — make.fun program/v1 entry.
+// Competition: u-kiencx-seven-day-desk-break-plan-ca8b5309 — entries close 2026-12-05 22:00 Taipei.
+// Entry: a single line of 121 characters, inside the 1–1000 gate.
 //
 // Writes the answer text to $MAKEFUN_OUTPUT_DIR/entry.txt (the grader
 // mounts that as /output; locally run MAKEFUN_OUTPUT_DIR=out node main.ts).
